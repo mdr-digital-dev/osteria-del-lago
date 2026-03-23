@@ -96,7 +96,7 @@ export default function Gallery() {
             onClick={() => setLightbox(null)}
           >
             <button
-              className="absolute top-6 right-6 z-60"
+              className="absolute top-6 right-6 z-[60]"
               style={{ background: "none", border: "none", color: "#C9A84C", cursor: "pointer" }}
               onClick={() => setLightbox(null)}
               aria-label="Close"

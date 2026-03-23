@@ -116,7 +116,7 @@ export default function About() {
             </motion.a>
 
             {/* Stats */}
-            <motion.div variants={fadeUp} className="flex gap-8 mt-8">
+            <motion.div variants={fadeUp} className="flex gap-6 mt-8 flex-wrap">
               {[
                 { label: "Est.", value: "2008" },
                 { label: "Fresh", value: "Daily" },
@@ -156,8 +156,8 @@ export default function About() {
             variants={slideInRight}
             initial="hidden"
             animate={inView ? "visible" : "hidden"}
-            className="relative"
-            style={{ height: "clamp(380px, 55vw, 580px)" }}
+            className="relative lg:pr-5 lg:pb-5"
+            style={{ height: "clamp(320px, 55vw, 580px)" }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -166,12 +166,13 @@ export default function About() {
               className="w-full h-full object-cover"
               style={{ borderRadius: "2px" }}
             />
-            {/* Gold frame accent */}
+            {/* Gold frame accent — desktop only */}
             <div
+              className="hidden lg:block"
               style={{
                 position: "absolute",
-                bottom: "-16px",
-                right: "-16px",
+                bottom: "0",
+                right: "0",
                 width: "80%",
                 height: "80%",
                 border: "1px solid rgba(201,168,76,0.35)",

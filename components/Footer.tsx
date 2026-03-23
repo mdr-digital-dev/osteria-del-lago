@@ -3,7 +3,12 @@
 import { RESTAURANT } from "@/lib/constants";
 
 export default function Footer() {
-  const links = ["Menu", "Our Story", "Gallery", "Reservations"];
+  const links = [
+  { label: "Menu", href: "#menu" },
+  { label: "Our Story", href: "#about" },
+  { label: "Gallery", href: "#gallery" },
+  { label: "Reservations", href: "#reservations" },
+];
 
   return (
     <footer style={{ backgroundColor: "#111111", borderTop: "1px solid rgba(201,168,76,0.12)", padding: "3rem 1.5rem 2rem" }}>
@@ -33,8 +38,8 @@ export default function Footer() {
         <nav className="flex justify-center flex-wrap gap-6 mb-6">
           {links.map((l) => (
             <a
-              key={l}
-              href={`#${l.toLowerCase().replace(" ", "")}`}
+              key={l.label}
+              href={l.href}
               style={{
                 fontFamily: "var(--font-dm-sans)",
                 fontSize: "9px",
@@ -47,7 +52,7 @@ export default function Footer() {
               onMouseEnter={(e) => (e.currentTarget.style.color = "#C9A84C")}
               onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(245,240,232,0.4)")}
             >
-              {l}
+              {l.label}
             </a>
           ))}
         </nav>

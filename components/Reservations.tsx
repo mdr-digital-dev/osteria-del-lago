@@ -173,7 +173,7 @@ export default function Reservations() {
                     onFocus={(e) => (e.target.style.borderColor = "rgba(201,168,76,0.5)")}
                     onBlur={(e) => (e.target.style.borderColor = "rgba(245,240,232,0.15)")} />
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label style={labelStyle}>Date</label>
                     <input type="date" required style={{ ...inputStyle, colorScheme: "dark" }}
@@ -188,14 +188,14 @@ export default function Reservations() {
                       {TIMES.map((t) => <option key={t} value={t} style={{ backgroundColor: "#2D1B1B" }}>{t}</option>)}
                     </select>
                   </div>
-                  <div>
-                    <label style={labelStyle}>Party Size</label>
-                    <select style={{ ...inputStyle, cursor: "pointer" }}
-                      onFocus={(e) => (e.target.style.borderColor = "rgba(201,168,76,0.5)")}
-                      onBlur={(e) => (e.target.style.borderColor = "rgba(245,240,232,0.15)")}>
-                      {[1,2,3,4,5,6,7,"8+"].map((n) => <option key={n} value={n} style={{ backgroundColor: "#2D1B1B" }}>{n} {typeof n === "number" && n === 1 ? "Guest" : "Guests"}</option>)}
-                    </select>
-                  </div>
+                </div>
+                <div>
+                  <label style={labelStyle}>Party Size</label>
+                  <select style={{ ...inputStyle, cursor: "pointer" }}
+                    onFocus={(e) => (e.target.style.borderColor = "rgba(201,168,76,0.5)")}
+                    onBlur={(e) => (e.target.style.borderColor = "rgba(245,240,232,0.15)")}>
+                    {[1,2,3,4,5,6,7,"8+"].map((n) => <option key={n} value={n} style={{ backgroundColor: "#2D1B1B" }}>{n} {typeof n === "number" && n === 1 ? "Guest" : "Guests"}</option>)}
+                  </select>
                 </div>
                 <div>
                   <label style={labelStyle}>Special Requests</label>

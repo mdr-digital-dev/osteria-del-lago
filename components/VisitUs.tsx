@@ -18,7 +18,7 @@ export default function VisitUs() {
       style={{ backgroundColor: "#1A1A1A", padding: "clamp(4rem, 8vw, 7rem) 0" }}
     >
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden" style={{ borderRadius: "2px" }}>
+        <div className="grid grid-cols-1 lg:grid-cols-2 overflow-hidden" style={{ borderRadius: "2px" }}>
 
           {/* Map placeholder */}
           <motion.div
@@ -27,7 +27,7 @@ export default function VisitUs() {
             animate={inView ? "visible" : "hidden"}
             className="relative flex items-end"
             style={{
-              minHeight: "380px",
+              minHeight: "clamp(260px, 50vw, 380px)",
               background: "linear-gradient(135deg, #2D1B1B 0%, #1A1A1A 100%)",
             }}
           >

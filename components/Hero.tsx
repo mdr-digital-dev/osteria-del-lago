@@ -104,7 +104,7 @@ export default function Hero() {
         </motion.p>
 
         {/* CTAs */}
-        <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4 items-center">
+        <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center w-full sm:w-auto px-4 sm:px-0">
           <a
             href="#reservations"
             style={{
@@ -119,6 +119,8 @@ export default function Hero() {
               textDecoration: "none",
               fontWeight: 500,
               transition: "background-color 0.25s",
+              width: "100%",
+              textAlign: "center",
             }}
             onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#D4B86A")}
             onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#C9A84C")}
@@ -138,6 +140,8 @@ export default function Hero() {
               borderRadius: "2px",
               textDecoration: "none",
               transition: "border-color 0.25s, color 0.25s",
+              width: "100%",
+              textAlign: "center",
             }}
             onMouseEnter={(e) => {
               e.currentTarget.style.borderColor = "#C9A84C";

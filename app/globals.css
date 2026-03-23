@@ -55,6 +55,13 @@ body {
   animation: bounceSlow 2.2s ease-in-out infinite;
 }
 
+/* Mobile overrides */
+@media (max-width: 640px) {
+  .menu-tabs-wrap {
+    gap: 0;
+  }
+}
+
 /* Gold divider line */
 .gold-line {
   width: 60px;

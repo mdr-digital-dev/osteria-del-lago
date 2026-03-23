@@ -75,7 +75,7 @@ export default function Reviews() {
         </div>
 
         {/* Review carousel */}
-        <div className="relative overflow-hidden" style={{ minHeight: "180px" }}>
+        <div className="relative overflow-hidden" style={{ minHeight: "200px" }}>
           <AnimatePresence custom={direction} mode="wait">
             <motion.div
               key={current}
