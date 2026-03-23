@@ -31,7 +31,7 @@ export default function About() {
             <motion.h2
               variants={fadeUp}
               style={{
-                fontFamily: "var(--font-cormorant)",
+                fontFamily: "var(--font-cormorant-var)",
                 fontWeight: 500,
                 fontSize: "clamp(2.2rem, 5vw, 3.4rem)",
                 color: "#1A1A1A",
@@ -47,7 +47,7 @@ export default function About() {
             <motion.p
               variants={fadeUp}
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontWeight: 300,
                 fontSize: "0.97rem",
                 color: "#444",
@@ -64,7 +64,7 @@ export default function About() {
             <motion.p
               variants={fadeUp}
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontWeight: 300,
                 fontSize: "0.97rem",
                 color: "#444",
@@ -80,7 +80,7 @@ export default function About() {
             <motion.p
               variants={fadeUp}
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontWeight: 300,
                 fontSize: "0.97rem",
                 color: "#444",
@@ -99,7 +99,7 @@ export default function About() {
               variants={fadeUp}
               href="#menu"
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontSize: "10px",
                 letterSpacing: "0.2em",
                 textTransform: "uppercase",
@@ -125,7 +125,7 @@ export default function About() {
                 <div key={s.label}>
                   <div
                     style={{
-                      fontFamily: "var(--font-cormorant)",
+                      fontFamily: "var(--font-cormorant-var)",
                       fontStyle: "italic",
                       fontSize: "2rem",
                       color: "#2D1B1B",
@@ -136,7 +136,7 @@ export default function About() {
                   </div>
                   <div
                     style={{
-                      fontFamily: "var(--font-dm-sans)",
+                      fontFamily: "var(--font-dm-sans-var)",
                       fontSize: "9px",
                       letterSpacing: "0.2em",
                       textTransform: "uppercase",

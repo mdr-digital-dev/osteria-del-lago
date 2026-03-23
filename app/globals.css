@@ -1,43 +1,56 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-:root {
-  --burgundy: #2D1B1B;
-  --burgundy-light: #3D2525;
-  --cream: #F5F0E8;
-  --cream-dark: #EDE5D4;
-  --gold: #C9A84C;
-  --gold-light: #D4B86A;
-  --charcoal: #1A1A1A;
-  --charcoal-light: #252525;
-  --text-dark: #1A1A1A;
-  --text-light: #F5F0E8;
+@theme {
+  --font-cormorant: var(--font-cormorant-var);
+  --font-dm-sans: var(--font-dm-sans-var);
+
+  --color-burgundy: #2D1B1B;
+  --color-burgundy-light: #3D2525;
+  --color-cream: #F5F0E8;
+  --color-cream-dark: #EDE5D4;
+  --color-gold: #C9A84C;
+  --color-gold-light: #D4B86A;
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-light: #252525;
+  --color-ivory: #FDFAF4;
 }
 
-* {
+/* ─── Base Reset ─── */
+*, *::before, *::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
-  background-color: var(--charcoal);
-  color: var(--text-light);
+  background-color: #1A1A1A;
+  color: #F5F0E8;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
 /* Custom scrollbar */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--charcoal); }
-::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #1A1A1A; }
+::-webkit-scrollbar-thumb { background: #C9A84C; border-radius: 2px; }
 
-/* Marquee animation */
+/* Text selection */
+::selection { background: #C9A84C; color: #1A1A1A; }
+
+/* Focus states */
+*:focus-visible {
+  outline: 2px solid #C9A84C;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ─── Marquee Animation ─── */
 @keyframes marquee {
-  0% { transform: translateX(0); }
+  0%   { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
 
@@ -45,36 +58,47 @@ body {
   animation: marquee 28s linear infinite;
 }
 
-/* Slow bounce */
+/* ─── Bounce Animation (scroll arrow) ─── */
 @keyframes bounceSlow {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(8px); }
+  50%       { transform: translateY(8px); }
 }
 
 .animate-bounce-slow {
   animation: bounceSlow 2.2s ease-in-out infinite;
 }
 
-/* Mobile overrides */
-@media (max-width: 640px) {
-  .menu-tabs-wrap {
-    gap: 0;
-  }
+/* ─── Button fill animation ─── */
+.btn-gold {
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
 }
 
-/* Gold divider line */
-.gold-line {
-  width: 60px;
-  height: 1px;
-  background-color: var(--gold);
-  opacity: 0.6;
+.btn-gold::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #D4B86A;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+  z-index: -1;
 }
 
-/* Section label style */
-.section-label {
-  font-size: 10px;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: var(--gold);
-  opacity: 0.85;
+.btn-gold:hover::after {
+  transform: scaleX(1);
+}
+
+/* ─── Animated underline for links ─── */
+.link-underline {
+  background-image: linear-gradient(#C9A84C, #C9A84C);
+  background-size: 0% 1px;
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  transition: background-size 0.3s ease;
+}
+
+.link-underline:hover {
+  background-size: 100% 1px;
 }

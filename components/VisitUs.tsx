@@ -42,10 +42,10 @@ export default function VisitUs() {
                 <div style={{ color: "#C9A84C", marginBottom: "0.75rem", display: "flex", justifyContent: "center" }}>
                   <MapPin size={36} strokeWidth={1.2} />
                 </div>
-                <div style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "1.3rem", color: "#F5F0E8", marginBottom: "0.3rem" }}>
+                <div style={{ fontFamily: "var(--font-cormorant-var)", fontStyle: "italic", fontSize: "1.3rem", color: "#F5F0E8", marginBottom: "0.3rem" }}>
                   Naperville, IL
                 </div>
-                <div style={{ fontFamily: "var(--font-dm-sans)", fontSize: "11px", letterSpacing: "0.14em", color: "rgba(245,240,232,0.45)" }}>
+                <div style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "11px", letterSpacing: "0.14em", color: "rgba(245,240,232,0.45)" }}>
                   {RESTAURANT.address}
                 </div>
               </div>
@@ -60,7 +60,7 @@ export default function VisitUs() {
                 borderRadius: "2px",
               }}
             >
-              <span style={{ fontFamily: "var(--font-dm-sans)", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "#C9A84C" }}>
+              <span style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "9px", letterSpacing: "0.2em", textTransform: "uppercase", color: "#C9A84C" }}>
                 Valet Parking Available
               </span>
             </div>
@@ -81,7 +81,7 @@ export default function VisitUs() {
             <motion.h2
               variants={fadeUp}
               style={{
-                fontFamily: "var(--font-cormorant)",
+                fontFamily: "var(--font-cormorant-var)",
                 fontStyle: "italic",
                 fontWeight: 400,
                 fontSize: "clamp(1.8rem, 4vw, 2.6rem)",
@@ -105,10 +105,10 @@ export default function VisitUs() {
               >
                 <div style={{ color: "#C9A84C", flexShrink: 0, marginTop: "1px" }}>{item.icon}</div>
                 <div>
-                  <div style={{ fontFamily: "var(--font-dm-sans)", fontSize: "9px", letterSpacing: "0.18em", textTransform: "uppercase", color: "rgba(245,240,232,0.35)", marginBottom: "0.2rem" }}>
+                  <div style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "9px", letterSpacing: "0.18em", textTransform: "uppercase", color: "rgba(245,240,232,0.35)", marginBottom: "0.2rem" }}>
                     {item.label}
                   </div>
-                  <div style={{ fontFamily: "var(--font-dm-sans)", fontSize: "0.88rem", color: "rgba(245,240,232,0.75)" }}>
+                  <div style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "0.88rem", color: "rgba(245,240,232,0.75)" }}>
                     {item.value}
                   </div>
                 </div>
@@ -118,14 +118,14 @@ export default function VisitUs() {
             <motion.div variants={fadeUp} className="mt-6">
               <div className="flex gap-2 items-center mb-3" style={{ color: "#C9A84C" }}>
                 <Clock size={16} strokeWidth={1.5} />
-                <span style={{ fontFamily: "var(--font-dm-sans)", fontSize: "9px", letterSpacing: "0.18em", textTransform: "uppercase", color: "rgba(245,240,232,0.35)" }}>
+                <span style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "9px", letterSpacing: "0.18em", textTransform: "uppercase", color: "rgba(245,240,232,0.35)" }}>
                   Hours
                 </span>
               </div>
               {RESTAURANT.hours.map((h) => (
                 <div key={h.days} className="flex justify-between py-2" style={{ borderBottom: "1px solid rgba(245,240,232,0.06)" }}>
-                  <span style={{ fontFamily: "var(--font-dm-sans)", fontSize: "0.8rem", color: "rgba(245,240,232,0.5)" }}>{h.days}</span>
-                  <span style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "0.9rem", color: "#C9A84C" }}>{h.hours}</span>
+                  <span style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "0.8rem", color: "rgba(245,240,232,0.5)" }}>{h.days}</span>
+                  <span style={{ fontFamily: "var(--font-cormorant-var)", fontStyle: "italic", fontSize: "0.9rem", color: "#C9A84C" }}>{h.hours}</span>
                 </div>
               ))}
             </motion.div>

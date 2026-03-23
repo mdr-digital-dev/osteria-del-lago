@@ -54,7 +54,7 @@ export default function Reviews() {
           <motion.h2
             variants={fadeUp}
             style={{
-              fontFamily: "var(--font-cormorant)",
+              fontFamily: "var(--font-cormorant-var)",
               fontStyle: "italic",
               fontWeight: 400,
               fontSize: "clamp(2rem, 5vw, 3.2rem)",
@@ -88,7 +88,7 @@ export default function Reviews() {
             >
               <blockquote
                 style={{
-                  fontFamily: "var(--font-cormorant)",
+                  fontFamily: "var(--font-cormorant-var)",
                   fontStyle: "italic",
                   fontWeight: 400,
                   fontSize: "clamp(1.15rem, 3vw, 1.55rem)",
@@ -101,7 +101,7 @@ export default function Reviews() {
               </blockquote>
               <div
                 style={{
-                  fontFamily: "var(--font-dm-sans)",
+                  fontFamily: "var(--font-dm-sans-var)",
                   fontSize: "11px",
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",

@@ -22,7 +22,7 @@ export default function Reservations() {
   };
 
   const inputStyle: React.CSSProperties = {
-    fontFamily: "var(--font-dm-sans)",
+    fontFamily: "var(--font-dm-sans-var)",
     fontSize: "0.85rem",
     color: "#F5F0E8",
     backgroundColor: "rgba(245,240,232,0.06)",
@@ -35,7 +35,7 @@ export default function Reservations() {
   };
 
   const labelStyle: React.CSSProperties = {
-    fontFamily: "var(--font-dm-sans)",
+    fontFamily: "var(--font-dm-sans-var)",
     fontSize: "9px",
     letterSpacing: "0.2em",
     textTransform: "uppercase",
@@ -67,7 +67,7 @@ export default function Reservations() {
             <motion.h2
               variants={fadeUp}
               style={{
-                fontFamily: "var(--font-cormorant)",
+                fontFamily: "var(--font-cormorant-var)",
                 fontStyle: "italic",
                 fontWeight: 400,
                 fontSize: "clamp(2rem, 5vw, 3.2rem)",
@@ -82,7 +82,7 @@ export default function Reservations() {
             <motion.p
               variants={fadeUp}
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontWeight: 300,
                 fontSize: "0.9rem",
                 color: "rgba(245,240,232,0.6)",
@@ -102,10 +102,10 @@ export default function Reservations() {
                   className="flex justify-between py-3"
                   style={{ borderBottom: "1px solid rgba(245,240,232,0.08)" }}
                 >
-                  <span style={{ fontFamily: "var(--font-dm-sans)", fontSize: "0.82rem", color: "rgba(245,240,232,0.55)" }}>
+                  <span style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "0.82rem", color: "rgba(245,240,232,0.55)" }}>
                     {h.days}
                   </span>
-                  <span style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "0.95rem", color: "#C9A84C" }}>
+                  <span style={{ fontFamily: "var(--font-cormorant-var)", fontStyle: "italic", fontSize: "0.95rem", color: "#C9A84C" }}>
                     {h.hours}
                   </span>
                 </div>
@@ -116,7 +116,7 @@ export default function Reservations() {
               <a
                 href={`tel:${RESTAURANT.phone}`}
                 style={{
-                  fontFamily: "var(--font-cormorant)",
+                  fontFamily: "var(--font-cormorant-var)",
                   fontStyle: "italic",
                   fontSize: "1.3rem",
                   color: "#F5F0E8",
@@ -144,10 +144,10 @@ export default function Reservations() {
                     <circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" />
                   </svg>
                 </div>
-                <h3 style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "1.8rem", color: "#F5F0E8", marginBottom: "0.6rem" }}>
+                <h3 style={{ fontFamily: "var(--font-cormorant-var)", fontStyle: "italic", fontSize: "1.8rem", color: "#F5F0E8", marginBottom: "0.6rem" }}>
                   Request Received
                 </h3>
-                <p style={{ fontFamily: "var(--font-dm-sans)", fontSize: "0.85rem", color: "rgba(245,240,232,0.55)" }}>
+                <p style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "0.85rem", color: "rgba(245,240,232,0.55)" }}>
                   We&apos;ll confirm your reservation by email within 24 hours.
                 </p>
               </div>
@@ -210,7 +210,7 @@ export default function Reservations() {
                 <button
                   type="submit"
                   style={{
-                    fontFamily: "var(--font-dm-sans)",
+                    fontFamily: "var(--font-dm-sans-var)",
                     fontSize: "10px",
                     letterSpacing: "0.22em",
                     textTransform: "uppercase",

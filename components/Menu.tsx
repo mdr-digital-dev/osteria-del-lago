@@ -36,7 +36,7 @@ export default function Menu() {
           <motion.h2
             variants={fadeUp}
             style={{
-              fontFamily: "var(--font-cormorant)",
+              fontFamily: "var(--font-cormorant-var)",
               fontStyle: "italic",
               fontWeight: 400,
               fontSize: "clamp(2rem, 5vw, 3.2rem)",
@@ -55,7 +55,7 @@ export default function Menu() {
               key={tab}
               onClick={() => setActive(tab)}
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontSize: "10px",
                 letterSpacing: "0.2em",
                 textTransform: "uppercase",
@@ -91,7 +91,7 @@ export default function Menu() {
               <div className="flex-1">
                 <div
                   style={{
-                    fontFamily: "var(--font-cormorant)",
+                    fontFamily: "var(--font-cormorant-var)",
                     fontWeight: 500,
                     fontSize: "clamp(1.05rem, 2.5vw, 1.25rem)",
                     color: "#F5F0E8",
@@ -103,7 +103,7 @@ export default function Menu() {
                 </div>
                 <div
                   style={{
-                    fontFamily: "var(--font-dm-sans)",
+                    fontFamily: "var(--font-dm-sans-var)",
                     fontWeight: 300,
                     fontSize: "0.82rem",
                     color: "rgba(245,240,232,0.45)",
@@ -116,7 +116,7 @@ export default function Menu() {
               </div>
               <div
                 style={{
-                  fontFamily: "var(--font-cormorant)",
+                  fontFamily: "var(--font-cormorant-var)",
                   fontStyle: "italic",
                   fontSize: "1.1rem",
                   color: "#C9A84C",
@@ -134,7 +134,7 @@ export default function Menu() {
         <p
           className="text-center mt-8"
           style={{
-            fontFamily: "var(--font-dm-sans)",
+            fontFamily: "var(--font-dm-sans-var)",
             fontSize: "0.75rem",
             color: "rgba(245,240,232,0.3)",
             letterSpacing: "0.06em",

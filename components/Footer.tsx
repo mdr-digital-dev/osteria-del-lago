@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="text-center mb-6">
           <span
             style={{
-              fontFamily: "var(--font-cormorant)",
+              fontFamily: "var(--font-cormorant-var)",
               fontStyle: "italic",
               fontWeight: 400,
               fontSize: "1.8rem",
@@ -41,7 +41,7 @@ export default function Footer() {
               key={l.label}
               href={l.href}
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontSize: "9px",
                 letterSpacing: "0.2em",
                 textTransform: "uppercase",
@@ -91,10 +91,10 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="text-center">
-          <p style={{ fontFamily: "var(--font-dm-sans)", fontSize: "9px", letterSpacing: "0.14em", color: "rgba(245,240,232,0.2)", marginBottom: "0.3rem" }}>
+          <p style={{ fontFamily: "var(--font-dm-sans-var)", fontSize: "9px", letterSpacing: "0.14em", color: "rgba(245,240,232,0.2)", marginBottom: "0.3rem" }}>
             © {new Date().getFullYear()} {RESTAURANT.name}. All rights reserved.
           </p>
-          <p style={{ fontFamily: "var(--font-cormorant)", fontStyle: "italic", fontSize: "0.8rem", color: "rgba(201,168,76,0.3)" }}>
+          <p style={{ fontFamily: "var(--font-cormorant-var)", fontStyle: "italic", fontSize: "0.8rem", color: "rgba(201,168,76,0.3)" }}>
             Crafted with care in the Chicago suburbs
           </p>
         </div>

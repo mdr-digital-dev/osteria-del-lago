@@ -11,7 +11,7 @@ export default function Marquee() {
       <div className="flex whitespace-nowrap animate-marquee">
         <span
           style={{
-            fontFamily: "var(--font-cormorant)",
+            fontFamily: "var(--font-cormorant-var)",
             fontStyle: "italic",
             fontSize: "clamp(0.95rem, 2vw, 1.15rem)",
             color: "rgba(201,168,76,0.85)",
@@ -23,7 +23,7 @@ export default function Marquee() {
         <span
           aria-hidden
           style={{
-            fontFamily: "var(--font-cormorant)",
+            fontFamily: "var(--font-cormorant-var)",
             fontStyle: "italic",
             fontSize: "clamp(0.95rem, 2vw, 1.15rem)",
             color: "rgba(201,168,76,0.85)",

@@ -39,7 +39,7 @@ export default function Nav() {
             href="#home"
             className="transition-opacity hover:opacity-80"
             style={{
-              fontFamily: "var(--font-cormorant)",
+              fontFamily: "var(--font-cormorant-var)",
               fontStyle: "italic",
               fontWeight: 500,
               fontSize: "clamp(1.2rem, 2.5vw, 1.5rem)",
@@ -58,7 +58,7 @@ export default function Nav() {
                 key={l.href}
                 href={l.href}
                 style={{
-                  fontFamily: "var(--font-dm-sans)",
+                  fontFamily: "var(--font-dm-sans-var)",
                   fontSize: "11px",
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",
@@ -75,7 +75,7 @@ export default function Nav() {
             <a
               href="#reservations"
               style={{
-                fontFamily: "var(--font-dm-sans)",
+                fontFamily: "var(--font-dm-sans-var)",
                 fontSize: "10px",
                 letterSpacing: "0.2em",
                 textTransform: "uppercase",
@@ -124,7 +124,7 @@ export default function Nav() {
                   href={l.href}
                   onClick={() => setOpen(false)}
                   style={{
-                    fontFamily: "var(--font-cormorant)",
+                    fontFamily: "var(--font-cormorant-var)",
                     fontStyle: "italic",
                     fontSize: "2rem",
                     color: "#F5F0E8",
@@ -139,7 +139,7 @@ export default function Nav() {
                 href="#reservations"
                 onClick={() => setOpen(false)}
                 style={{
-                  fontFamily: "var(--font-dm-sans)",
+                  fontFamily: "var(--font-dm-sans-var)",
                   fontSize: "11px",
                   letterSpacing: "0.2em",
                   textTransform: "uppercase",

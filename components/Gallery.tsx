@@ -37,7 +37,7 @@ export default function Gallery() {
           <motion.h2
             variants={fadeUp}
             style={{
-              fontFamily: "var(--font-cormorant)",
+              fontFamily: "var(--font-cormorant-var)",
               fontStyle: "italic",
               fontWeight: 400,
               fontSize: "clamp(2rem, 5vw, 3.2rem)",
